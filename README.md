@@ -34,10 +34,9 @@ the development process.
   interview, one question at a time, behavior only, that turns a project idea
   into reviewable Gherkin feature files.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
-  interview record is written so it stays traceable: one dated entry per
-  ruling, tagged with who supplied it, so changes over time stay on the
-  record. It flags gaps in the interview record, and checks that the record
-  is well formed.
+  interview is written so it stays traceable, and changes over time stay on
+  record. It flags gaps in the interview record, and checks that the record is
+  well formed.
 - **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test) ·
   [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** — run
   the scenarios the agent wrote from that interview as acceptance tests, and
