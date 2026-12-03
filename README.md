@@ -28,13 +28,17 @@ Because every scenario runs on every change, a fix or a new feature that breaks
 agreed behavior turns a scenario red, and its name says which behavior broke.
 You stay in the conversation about what you want.
 
-- **/scope** — the discovery conversation, run by an agent: a structured scoping
+- **[/scope](https://github.com/bingh0/gherkin-node-test/tree/main/plugins/scope)**
+  — the discovery conversation, run by an agent: a structured scoping
   interview, one question at a time, behavior only, that turns a project idea
   into reviewable Gherkin feature files. Every ruling is recorded with who said
   it.
-- **[docketry](https://github.com/bingh0/docketry)** — lints that record: which
-  statements nobody ratified, which behavior has no failure case, which need
-  nothing serves.
+- **[docketry](https://github.com/bingh0/docketry)** — defines how that
+  interview record is written so it stays traceable: one dated entry per
+  ruling, tagged with who supplied it, so changes over time stay on the
+  record. It reports which statements nobody ratified, which behavior has no
+  failure case, and which need nothing serves, and it enforces the record's
+  structure by linting it.
 - **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test) ·
   [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** — run
   the scenarios the agent wrote from that interview as acceptance tests, on
