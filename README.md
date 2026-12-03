@@ -11,7 +11,8 @@ agent that wrote the code can pass without checking anything you cared about.
 
 Behavior-driven development (BDD) is a twenty-year-old answer to the same gap
 between people: agree on behavior as concrete examples in plain language
-(*Given… When… Then…*) and run those examples as tests. Many teams found it
+(*Given… When… Then…*) and run those examples as tests, with a small piece of
+code (a step definition) behind each line. Many teams found it
 high-friction: someone has to hold the discovery conversations, write and
 maintain the scenarios, and keep the step definitions from rotting as the code
 changes.
