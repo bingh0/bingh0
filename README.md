@@ -39,9 +39,9 @@ development process.
   interview is recorded so it stays traceable, and changes over time stay on
   record. It flags gaps in the interview record, and checks that it is well
   formed.
-- **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test)
+- **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test)**
   (JavaScript/TypeScript) ·
-  [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test) (Rust)**
+  **[gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** (Rust)
   — run the scenarios the agent wrote from that interview as acceptance tests.
   For another language, use a Gherkin runner for that language.
 - **[The failure ladder](https://github.com/bingh0/gherkin-node-test/blob/main/docs/failure-ladder.md)**
