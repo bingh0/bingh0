@@ -45,8 +45,7 @@ the development process.
   language.
 - **[The failure ladder](https://github.com/bingh0/gherkin-node-test/blob/main/docs/failure-ladder.md)**
   — a checklist of ways an agent-built test suite can pass while the code is
-  wrong, each with how to spot it and how to catch it. New failures get added
-  as they're found.
+  wrong, each with how to catch it. New failures get added as they're found.
 - **[gherkin-trace](https://github.com/bingh0/gherkin-trace)** — reads the
   feature files, their run history and the agent's journal to show where
   reviewed scenarios were weakened, and where human attention is needed.
