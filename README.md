@@ -50,5 +50,5 @@ process.
   — a checklist of ways an agent-built test suite can pass while the code is
   wrong, each with how to catch it. New failures get added as they're found.
 - **[gherkin-trace](https://github.com/bingh0/gherkin-trace)** — watches the
-  scenarios over time and shows where ones you reviewed were quietly weakened,
+  scenarios over time and shows which ones you reviewed were quietly weakened,
   so you know where to look.
