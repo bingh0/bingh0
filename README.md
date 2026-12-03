@@ -25,12 +25,11 @@ aBDD hands that work to the agent. The agent conducts an interactive scoping
 interview and records what was decided and who decided it. It writes the
 scenarios, writes the step definitions behind them, and writes the code. Test
 runners turn each scenario into a test. When scenarios and step definitions
-fall out of step (a line with no code behind it, code that no line uses), the
-run fails loudly and says what is wrong and where, so the agent can fix it.
-Because every scenario runs on every change, a fix or a new feature that breaks
-agreed behavior turns a scenario red, and its name says which behavior broke.
-You stay in the conversation about what you want throughout the development
-process.
+fall out of step, the run fails loudly and says what is wrong and where, so the
+agent can fix it. Run on every change, the scenarios catch a fix or new feature
+that breaks agreed behavior: a scenario turns red, and its name says which
+behavior broke. You stay in the conversation about what you want throughout the
+development process.
 
 - **[/scope](https://github.com/bingh0/gherkin-node-test/tree/main/plugins/scope)**
   — a structured scoping interview, run by an agent, one question at a time,
@@ -40,12 +39,11 @@ process.
   interview is written so it stays traceable, and changes over time stay on
   record. It flags gaps in the interview record, and checks that it is well
   formed.
-- **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test) ·
-  [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** — run
-  the scenarios the agent wrote from that interview as acceptance tests.
-  They cover code built in JavaScript/TypeScript (gherkin-node-test) and Rust
-  (gherkin-cargo-test); for another language, use a Gherkin runner for that
-  language.
+- **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test)
+  (JavaScript/TypeScript) ·
+  [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test) (Rust)**
+  — run the scenarios the agent wrote from that interview as acceptance tests.
+  For another language, use a Gherkin runner for that language.
 - **[The failure ladder](https://github.com/bingh0/gherkin-node-test/blob/main/docs/failure-ladder.md)**
   — a checklist of ways an agent-built test suite can pass while the code is
   wrong, each with how to catch it. New failures get added as they're found.
