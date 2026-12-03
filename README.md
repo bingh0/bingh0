@@ -8,6 +8,7 @@ When an agent writes the code, typing it is no longer the hard part. The hard
 part is getting the agent to build what you meant, and knowing when its "done"
 isn't. Intent stated in a chat fades across sessions, and tests written by the
 agent that wrote the code can pass without checking anything you cared about.
+And every fix or new feature risks quietly breaking something that used to work.
 
 Behavior-driven development (BDD) is a twenty-year-old answer to the same gap
 between people: agree on behavior as concrete examples in plain language
@@ -22,8 +23,10 @@ interview and records what was decided and who decided it. It writes the
 scenarios, writes the step definitions behind them, and writes the code. Test
 runners turn each scenario into a test, and when scenarios and step definitions
 fall out of step (a line with no code behind it, code that no line uses), the
-run fails loudly and says what is wrong and where, so the agent can fix it. You
-stay in the conversation about what you want.
+run fails loudly and says what is wrong and where, so the agent can fix it.
+Because every scenario runs on every change, a fix or a new feature that breaks
+agreed behavior turns a scenario red, and its name says which behavior broke.
+You stay in the conversation about what you want.
 
 - **/scope** — the discovery conversation, run by an agent: a structured scoping
   interview, one question at a time, behavior only, that turns a project idea
