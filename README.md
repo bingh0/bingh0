@@ -44,10 +44,9 @@ the development process.
   (gherkin-cargo-test); for another language, use a Gherkin runner for that
   language.
 - **[The failure ladder](https://github.com/bingh0/gherkin-node-test/blob/main/docs/failure-ladder.md)**
-  — the playbook for the reviewing agents: the ways we have seen an
-  agent-built suite go green while wrong, each with its tell, the catch that
-  exposes it, and a real specimen. A failure that fits no row becomes the next
-  row.
+  — a checklist of ways an agent-built test suite can pass while the code is
+  wrong, each with how to spot it and how to catch it. New failures get added
+  as they're found.
 - **[gherkin-trace](https://github.com/bingh0/gherkin-trace)** — reads the
   feature files, their run history and the agent's journal to show where
   reviewed scenarios were weakened, and where human attention is needed.
