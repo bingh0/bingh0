@@ -36,9 +36,8 @@ development process.
   behavior only, that turns a project idea into reviewable Gherkin feature
   files.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
-  interview is recorded so it stays traceable, and changes over time stay on
-  record. It flags gaps in the interview record, and checks that it is well
-  formed.
+  interview is recorded so it stays traceable over time. It flags gaps in the
+  interview record, and checks that it is well formed.
 - **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test)**
   (JavaScript/TypeScript) ·
   **[gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** (Rust)
