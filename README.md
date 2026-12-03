@@ -26,7 +26,8 @@ fall out of step (a line with no code behind it, code that no line uses), the
 run fails loudly and says what is wrong and where, so the agent can fix it.
 Because every scenario runs on every change, a fix or a new feature that breaks
 agreed behavior turns a scenario red, and its name says which behavior broke.
-You stay in the conversation about what you want.
+You stay in the conversation about what you want throughout
+the development process.
 
 - **[/scope](https://github.com/bingh0/gherkin-node-test/tree/main/plugins/scope)**
   — the discovery conversation, run by an agent: a structured scoping
