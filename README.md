@@ -6,34 +6,35 @@ compacted or a new session starts. It stands on its own; nothing below is needed
 ### Agentic Behavior-Driven Development (aBDD)
 
 When an agent writes the code, typing it is no longer the hard part. The hard
-part is getting the agent to build what you meant, and knowing when its "done"
-isn't. Intent stated in a chat fades across sessions, and tests written by the
-agent that wrote the code can pass without checking anything you cared about.
-And every fix or new feature risks quietly breaking something that used to work.
+part is getting the agent to build what you meant, and knowing whether it
+really did. Intent stated in a chat fades across sessions, and tests written by
+the agent that wrote the code can pass without checking anything you cared
+about. And every fix or new feature risks quietly breaking something that used
+to work.
 
 Behavior-driven development (BDD) is a twenty-year-old answer to the same gap
 between people: agree on behavior as concrete examples, called scenarios,
 written in Gherkin, a plain-language grammar of *Given… When… Then…* steps.
 Each scenario runs as a test, with a small piece of code (a step definition)
-behind each line. Many teams found it high-friction: someone has to hold the
-discovery conversations, write and maintain the scenarios, and keep the step
+behind each line. Many teams found it high-friction: someone has to conduct the
+scoping interviews, write and maintain the scenarios, and keep the step
 definitions from rotting as the code changes.
 
 aBDD hands that work to the agent. The agent conducts an interactive scoping
 interview and records what was decided and who decided it. It writes the
 scenarios, writes the step definitions behind them, and writes the code. Test
-runners turn each scenario into a test, and when scenarios and step definitions
+runners turn each scenario into a test. When scenarios and step definitions
 fall out of step (a line with no code behind it, code that no line uses), the
 run fails loudly and says what is wrong and where, so the agent can fix it.
 Because every scenario runs on every change, a fix or a new feature that breaks
 agreed behavior turns a scenario red, and its name says which behavior broke.
-You stay in the conversation about what you want throughout
-the development process.
+You stay in the conversation about what you want throughout the development
+process.
 
 - **[/scope](https://github.com/bingh0/gherkin-node-test/tree/main/plugins/scope)**
-  — the discovery conversation, run by an agent: a structured scoping
-  interview, one question at a time, behavior only, that turns a project idea
-  into reviewable Gherkin feature files.
+  — a structured scoping interview, run by an agent, one question at a time,
+  behavior only, that turns a project idea into reviewable Gherkin feature
+  files.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
   interview is written so it stays traceable, and changes over time stay on
   record. It flags gaps in the interview record, and checks that it is well
@@ -47,6 +48,6 @@ the development process.
 - **[The failure ladder](https://github.com/bingh0/gherkin-node-test/blob/main/docs/failure-ladder.md)**
   — a checklist of ways an agent-built test suite can pass while the code is
   wrong, each with how to catch it. New failures get added as they're found.
-- **[gherkin-trace](https://github.com/bingh0/gherkin-trace)** — reads the
-  feature files, their run history and the agent's journal to show where
-  reviewed scenarios were weakened, and where human attention is needed.
+- **[gherkin-trace](https://github.com/bingh0/gherkin-trace)** — watches the
+  scenarios over time and shows where ones you reviewed were quietly weakened,
+  so you know where to look.
