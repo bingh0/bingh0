@@ -31,8 +31,7 @@ You stay in the conversation about what you want.
 - **[/scope](https://github.com/bingh0/gherkin-node-test/tree/main/plugins/scope)**
   — the discovery conversation, run by an agent: a structured scoping
   interview, one question at a time, behavior only, that turns a project idea
-  into reviewable Gherkin feature files. Every ruling is recorded with who said
-  it.
+  into reviewable Gherkin feature files.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
   interview record is written so it stays traceable: one dated entry per
   ruling, tagged with who supplied it, so changes over time stay on the
