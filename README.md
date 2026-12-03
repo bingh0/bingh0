@@ -1,6 +1,7 @@
 **[treecontext](https://github.com/bingh0/treecontext-mcp)** — a searchable
-local journal of your AI coding agent's sessions: recall instead of compaction.
-It stands on its own; nothing below is needed to use it.
+local journal of your AI coding agent's sessions, so it can look up what was
+decided instead of losing it when the context is compacted. It stands on its
+own; nothing below is needed to use it.
 
 ### Agentic Behavior-Driven Development (aBDD)
 
