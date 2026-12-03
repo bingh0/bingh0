@@ -23,18 +23,17 @@ step definitions from rotting as the code changes.
 
 aBDD hands that work to the agent. The agent conducts an interactive scoping
 interview and records what was decided and who decided it. It writes the
-scenarios, writes the step definitions behind them, and writes the code. Test
-runners turn each scenario into a test. When scenarios and step definitions
-fall out of step, the run fails loudly and says what is wrong and where, so the
-agent can fix it. Run on every change, the scenarios catch a fix or new feature
-that breaks agreed behavior: a scenario turns red, and its name says which
-behavior broke. You stay in the conversation about what you want throughout the
-development process.
+scenarios, writes the step definitions behind them, and writes the code. When
+scenarios and step definitions fall out of step, the test run fails loudly and
+says what is wrong and where, so the agent can fix it. Run on every change, the
+scenarios catch a fix or new feature that breaks agreed behavior: a scenario
+turns red, and its name says which behavior broke. You stay in the conversation
+about what you want throughout the development process.
 
 - **[/scope](https://github.com/bingh0/gherkin-node-test/tree/main/plugins/scope)**
-  — a structured scoping interview, run by an agent, one question at a time,
-  behavior only, that turns a project idea into reviewable Gherkin feature
-  files.
+  — a structured scoping interview, run by an agent one question at a time,
+  about what to build rather than how. It turns a project idea into reviewable
+  Gherkin feature files.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
   interview is recorded so it stays traceable over time. It flags gaps in the
   interview record, and checks that it is well formed.
