@@ -14,9 +14,9 @@ Behavior-driven development (BDD) is a twenty-year-old answer to the same gap
 between people: agree on behavior as concrete examples, called scenarios,
 written in Gherkin, a plain-language grammar of *Given… When… Then…* steps.
 Each scenario runs as a test, with a small piece of code (a step definition)
-behind each line. Many teams found it high-friction: someone has to hold the discovery conversations, write and
-maintain the scenarios, and keep the step definitions from rotting as the code
-changes.
+behind each line. Many teams found it high-friction: someone has to hold the
+discovery conversations, write and maintain the scenarios, and keep the step
+definitions from rotting as the code changes.
 
 aBDD hands that work to the agent. The agent conducts an interactive scoping
 interview and records what was decided and who decided it. It writes the
