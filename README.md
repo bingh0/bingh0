@@ -35,8 +35,8 @@ the development process.
   into reviewable Gherkin feature files.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
   interview is written so it stays traceable, and changes over time stay on
-  record. It flags gaps in the interview record, and checks that the record is
-  well formed.
+  record. It flags gaps in the interview record, and checks that it is well
+  formed.
 - **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test) ·
   [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** — run
   the scenarios the agent wrote from that interview as acceptance tests, and
