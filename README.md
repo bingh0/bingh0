@@ -36,14 +36,14 @@ the development process.
 - **[docketry](https://github.com/bingh0/docketry)** — defines how that
   interview record is written so it stays traceable: one dated entry per
   ruling, tagged with who supplied it, so changes over time stay on the
-  record. It reports which statements nobody ratified, which behavior has no
-  failure case, and which need nothing serves, and it enforces the record's
-  structure by linting it.
+  record. It flags gaps in the interview record, and checks that the record
+  is well formed.
 - **[gherkin-node-test](https://github.com/bingh0/gherkin-node-test) ·
   [gherkin-cargo-test](https://github.com/bingh0/gherkin-cargo-test)** — run
   the scenarios the agent wrote from that interview as acceptance tests, and
-  treat every silence as a bug. They cover code built in JavaScript/TypeScript (gherkin-node-test) and Rust (gherkin-cargo-test); for another
-  language, use a Gherkin runner for that language.
+  treat every silence as a bug. They cover code built in
+  JavaScript/TypeScript (gherkin-node-test) and Rust (gherkin-cargo-test); for
+  another language, use a Gherkin runner for that language.
 - **[The failure ladder](https://github.com/bingh0/gherkin-node-test/blob/main/docs/failure-ladder.md)**
   — the playbook for the reviewing agents: the ways we have seen an
   agent-built suite go green while wrong, each with its tell, the catch that
