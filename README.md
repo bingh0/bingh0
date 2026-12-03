@@ -17,12 +17,13 @@ high-friction: someone has to hold the discovery conversations, write and
 maintain the scenarios, and keep the step definitions from rotting as the code
 changes.
 
-aBDD hands that work to the agent. The agent runs the scoping interview and
-records what was decided and who decided it; it writes the scenarios, binds
-them and builds the code; and the runners fail loudly on the silent gaps that
-let a suite stop checking: an unbound step, a dead step definition, a filter
-that runs nothing. You stay in the conversation about behavior, not in the
-Gherkin.
+aBDD hands that work to the agent. The agent conducts an interactive scoping
+interview and records what was decided and who decided it. It writes the
+scenarios, writes the step definitions behind them, and writes the code. Test
+runners turn each scenario into a test, and when scenarios and step definitions
+fall out of step (a line with no code behind it, code that no line uses), the
+run fails loudly and says what is wrong and where, so the agent can fix it. You
+stay in the conversation about what you want.
 
 - **/scope** — the discovery conversation, run by an agent: a structured scoping
   interview, one question at a time, behavior only, that turns a project idea
